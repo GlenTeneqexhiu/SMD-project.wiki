@@ -16,7 +16,7 @@ The software will be designed in a way that future updates and changes by the de
 
 4. Effectiveness
 
-The software will be designed in a way that allows users to complete their tasks seamlessly and effortlessly in a timely manner while also limiting the amount of errors that may limit the software's efficiency and efficacy. 
+The software will be designed in a way that allows users to complete their tasks seamlessly and effortlessly in a timely manner while also limiting the amount of errors that may hinder the software's efficiency and efficacy. 
 
 3.2.1.3 - Efficiency
 
