@@ -25,12 +25,15 @@ The software will be designed in a way that allows users to complete their tasks
 The software will be application based and accessible locally on a personal computer device at the work site for all users and all user levels. Since the application will only be accessible locally, internet connection is not required and will not be implemented for this product.
 
 2. Responsiveness
+
 In the event of external interrupts, the application should save the state it was in prior to said interrupts and return to it after they have been handled in order to maintain the software's integrity and to avoid compromising any crucial data.
 
 3. Availability
+
 The application will only be available locally on a personal computer device at the work site.
 
 4. Errors
+
 In the event that users will face errors while operating the application, contingencies will be put in place in order to handle said errors and maintain the integrity of the software and its data.
  
 
