@@ -1,0 +1,17 @@
+# Week 1
+During the first week, we gathered and decided on the idea for the Software Modeling & Design project. After our discussion we decided to proceed with the documentation of a bookstore app. We identified the key features and functionality required for a comprehensive documentation of such an app.
+
+# Week 2
+During the second week, we completed section 1.1 of the documentation. This involved creating an overview of the software and its main objectives, as well as identifying the target audience and their requirements.
+
+## Work division
+Section 1.1 was written mainly by the group leader: Marko Maksuti.
+
+# Week 3
+In the third week, we made significant progress on the documentation, completing sections 1.2-2.5. This involved writing more detailed information about the purpose & scope of the specification, and information about the product context, user characteristics, assumptions, constraints, and dependencies.
+
+## Work division
+- Marko Maksuti: Section 1.2
+- Diora Delvina: Sections 2.1-2.2
+- Irida Hoxha: Sections 2.3-2.4
+- Elisa Gjuraj: Section 2.5
