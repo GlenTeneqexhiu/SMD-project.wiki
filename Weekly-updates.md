@@ -15,3 +15,11 @@ In the third week, we made significant progress on the documentation, completing
 - Diora Delvina: Sections 2.1-2.2
 - Irida Hoxha: Sections 2.3-2.4
 - Elisa Gjuraj: Section 2.5
+
+# Week 4
+In the fourth week, we started working on the various diagrams. We made use case diagrams, state diagrams and activity diagrams. 
+
+## Work division
+- Use Case Diagrams: Diora Delvina, Irida Hoxha
+- State Diagrams: Marko Maksuti, Nevina Dervishi, Elisa Gjuraj
+- Activity Diagrams: Marko Maksuti, Glen Teneqexhiu
