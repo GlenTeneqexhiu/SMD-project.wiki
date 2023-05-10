@@ -1,0 +1,15 @@
+##  Week 1
+
+In the first week, our group decided on the topic for our project - Bookstore Management System and identified key features and required functionalities and documented them.  
+
+## Week 2
+
+During the second week, section 1.1 was completed mainly by Marko, containing the overview of the project. Also included the main objectives and identifying the target audience.
+
+## Week 3
+
+After the work division, I completed sections 2.1- 2.2 of the documentation. I specified the product's purpose and user characteristics. This better showed how the different level users will perform certain tasks in the system. it also outlines the storage type used, app effectiveness, and user-friendliness.
+
+## Week 4 
+
+In the 4th week, Ira and I worked on use case diagrams separate for each user type: librarian, manager and administrator.
