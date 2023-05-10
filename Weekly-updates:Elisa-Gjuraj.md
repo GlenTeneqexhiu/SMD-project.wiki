@@ -5,4 +5,4 @@ In the second week, we focused on completing section 1.1 of the project document
 # Week 3
 By the third week, I contributed to documenting section 2.5 of the project that involved dependencies, which helped us identify potential risks and dependencies that we would need to manage throughout the project's life cycle.
 # Week 4
-During the fourth week, I worked on creating state diagrams for book management, logging in, selling books, and listing books. 
+During the fourth week, I worked on creating state diagrams for book management, logging in, selling books, and book list. 
