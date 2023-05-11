@@ -1,0 +1,4 @@
+During these weeks, I worked on several aspects of the project, including state diagram of sales statistics, author management, and user management.
+
+This involved creating a system for managing user accounts, including registration, login, and authentication. For authors, I developed a set of tools to help manage their content, such as adding and editing books, updating book descriptions, and tracking sales statistic etc.
+Finally, I assisted with some requirements gathering, helping to identify the key features and functionality needed for the project. This involved working closely with stakeholders and other team members to understand their needs and priorities, and translating those into clear and actionable requirements.
