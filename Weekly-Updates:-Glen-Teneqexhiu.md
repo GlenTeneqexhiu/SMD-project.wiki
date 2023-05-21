@@ -11,7 +11,7 @@ More work done on documentation. I worked on sections 3.2.1.2 and 3.2.1.3 ahead 
 Marko and I worked on activity diagrams.
 
 # Week 5
-Other group members were assigned/worked on chapter 3.1 for the project documentation
+Other group members were assigned/worked on chapter 3.1 for the project documentation.
 
 # Week 6
-Marko and I worked on Sequence Diagrams
+Marko and I worked on Sequence Diagrams.
