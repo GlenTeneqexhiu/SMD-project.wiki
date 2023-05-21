@@ -1,4 +1,4 @@
-# Week 1
+# # Week 1
 Group decided on project topic; Bookstore Management System. Key requirements and features were identified and documented.
 
 # Week 2
@@ -9,3 +9,9 @@ More work done on documentation. I worked on sections 3.2.1.2 and 3.2.1.3 ahead 
 
 # Week 4
 Marko and I worked on activity diagrams.
+
+# Week 5
+Other group members were assigned/worked on chapter 3.1 for the project documentation
+
+# Week 6
+Marko and I worked on Sequence Diagrams
