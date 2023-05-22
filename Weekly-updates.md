@@ -28,4 +28,12 @@ In the fourth week, we started working on the various diagrams. We made use case
 In the fifth week, we completed section 3.1 of the documentation.
 
 ## Work division
-The section was worked on by Nevina Dervishi and Elisa Gjuraj 
+The section was worked on by Nevina Dervishi and Elisa Gjuraj
+
+# Week 6
+In the sixth week, we continued on working on the diagrams, specifically sequence diagrams, communication diagrams and class diagrams.
+
+## Work division
+- Sequence Diagrams: Marko Maksuti, Glen Teneqexhiu
+- Communication Diagrams: Diora Delvina, Irida Hoxha
+- Class Diagram: Nevina Dervishi, Elisa Gjuraj
