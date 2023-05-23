@@ -1,19 +1,19 @@
-# WEEK 1
+# Week 1
 
 Following a thorough analysis, we picked the topic and decided to work with the Bookstore Management System. We identified a number of system-required features and functionalities. The project-related documentation was saved in the GitHub repository.
 
-# WEEK 2
+# Week 2
 
 The group leader provided an overview of the project documents during the second week. We did additional research, which included identifying potential gaps and room for improvement. We additionally assigned the tasks among the members of the group.
 
-# WEEK 3
+# Week 3
 
 On the third week, I finished sections 2.3 to 2.4 of the documentation. They contain some product descriptions, particularly one on assumptions and restrictions. I identified some of the conditions, occurrences, guidelines, and constraints that impact how quickly and effectively a project can be accomplished.
 
-# WEEK 4
+# Week 4
 
 During the fourth week, Diora and I created the use case diagrams which serve the relationship between actors and bookstore application. For each actor, use cases were created with examples of how they interact with the system.
 
-# WEEK 6
+# Week 6
 
 I worked with Diora to build the project's communication/collaboration diagrams during the sixth week.
