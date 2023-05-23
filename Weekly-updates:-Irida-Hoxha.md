@@ -12,7 +12,7 @@ On the third week, I finished sections 2.3 to 2.4 of the documentation. They con
 
 # WEEK 4
 
-During the fourth week, Diora and I created the use case diagrams which serve the relationship between actors and bookstore application. For each actor, use cases are created with examples of how they interact with the system.
+During the fourth week, Diora and I created the use case diagrams which serve the relationship between actors and bookstore application. For each actor, use cases were created with examples of how they interact with the system.
 
 # WEEK 6
 
