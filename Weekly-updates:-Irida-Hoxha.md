@@ -16,4 +16,4 @@ During the fourth week, Diora and I created the use case diagrams which serve th
 
 # WEEK 6
 
-I worked with Diora this week to design the project's communication/collaboration diagrams.
+I worked with Diora to build the project's communication/collaboration diagrams during the sixth week.
