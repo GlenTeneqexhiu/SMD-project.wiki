@@ -13,3 +13,7 @@ After the work division, I completed sections 2.1- 2.2 of the documentation. I s
 # Week 4 
 
 In the 4th week, Ira and I worked on use case diagrams separate for each user type: librarian, manager and administrator.
+
+# Week 6
+
+During this week I worked with Ira to complete the communication diagrams. The communication diagrams show the flow of messages between objects and the implied relationships between classes. We made separate diagrams for the main functionalities of our program, which contain: the login communication diagram, the book list diagram, the sales statistics diagram, the bookselling diagram, author management, and user management.  
