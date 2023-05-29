@@ -37,3 +37,13 @@ In the sixth week, we continued on working on the diagrams, specifically sequenc
 - Sequence Diagrams: Marko Maksuti, Glen Teneqexhiu
 - Communication Diagrams: Diora Delvina, Irida Hoxha
 - Class Diagram: Nevina Dervishi, Elisa Gjuraj
+
+# Week 7
+In the seventh week, we completed chapter 3 of the documentation. This chapter is about requirements and this week we worked on non-functional requirements and domain requirements specifically.
+
+## Work division
+- Usability & Efficiency: Glen Teneqexhiu
+- Dependability, Security, Ethical & Legislative requirements: Elisa Gjuraj
+- Environmental & Operational requirements: Diora Delvina, Irida Hoxha
+- Development, External & Accounting requirements: Nevina Dervishi
+- User interface & Domain requirements: Marko Maksuti
