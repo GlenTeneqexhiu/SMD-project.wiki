@@ -12,5 +12,3 @@ During this week, I worked together with Nevina and and we clarified the functio
 During this week ,I worked together with Nevina to make  class diagram for our project 
 # Week 7
 During this week, I worked with the documentation, with which I dealt with 3.2.1.4Dependability,3.2.1.5 Security,3.2.3.2 Ethical Requirements,,3.2.3.3 Legislative Requirements.
-#Week 8
-During this week ,I worked together with Nevina and we maked Use Scenarios and Use Case Extended
