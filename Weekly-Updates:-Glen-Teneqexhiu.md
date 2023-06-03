@@ -17,4 +17,7 @@ Other group members were assigned/worked on chapter 3.1 for the project document
 Marko and I worked on Sequence Diagrams.
 
 # Week 7
-Completed section 3.2.1.2 through 3.1.2.3 on the requirements documentation
+Completed section 3.2.1.2 through 3.1.2.3 on the requirements documentation.
+
+# Week 8
+Worked on and finished the BPMN diagram.
