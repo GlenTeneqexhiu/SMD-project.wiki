@@ -47,3 +47,12 @@ In the seventh week, we completed chapter 3 of the documentation. This chapter i
 - Environmental & Operational requirements: Diora Delvina, Irida Hoxha
 - Development, External & Accounting requirements: Nevina Dervishi
 - User interface & Domain requirements: Marko Maksuti
+
+# Week 8
+In the eighth week, we completed chapters 4-5 of the documentation and worked on more diagrams.
+
+## Work division
+- User scenarios & use cases extended: Elisa Gjuraj, Nevina Dervishi
+- BPMN diagram: Glen Teneqexhiu
+- ERD, Design patterns: Marko Maksuti
+- DFD: Diora Delvina, Irida Hoxha
