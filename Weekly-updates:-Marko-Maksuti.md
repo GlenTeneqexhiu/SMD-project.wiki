@@ -14,6 +14,10 @@ During the fourth week we worked on the diagrams. As a group leader I oversaw th
 
 During the sixth week I worked with Glen to do the sequence diagrams. The sequence diagrams show the order in which objects and actors interact together. We made one diagram for each of the main functionalities of our Bookstore program: the login sequence diagram (how the user interacts with the login system), the book list diagram (show the UI interacts with the book controller to correctly show book information), sales statistics diagram (how the manager/admin interacts with the program to get sales statistics between two dates), book selling (how the librarian/manager/administrator, the system and the database interact with each other to sell and check out books) and lastly the book, user and author management diagrams, which are similar and show how the manager/admin can interact with the system add/edit/remove books/authors/users.
 
+# Week 7
+
+During the seventh I worked on User interface & Domain requirements on the documentation
+
 # Week 8
 
 During the eighth week I worked on the ERD diagram and Design Patterns (chapter 5) of the documentation.
