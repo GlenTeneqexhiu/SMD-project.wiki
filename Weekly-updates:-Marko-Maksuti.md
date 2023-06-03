@@ -1,4 +1,4 @@
-# Week 2.
+# Week 2
 
 During the second week, I was tasked to do section 1.1 of the documentation, the project overview. This involved describing the main features of the project, as well as the target audience. The general idea was decided by the team the previous week, a library management system, with three user levels. I elaborated it further by describing what each user level is able to do with the software.
 
