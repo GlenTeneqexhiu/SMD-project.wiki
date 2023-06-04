@@ -17,3 +17,7 @@ During the fourth week, Diora and I created the use case diagrams which serve th
 # Week 6
 
 I worked with Diora to build the project's communication/collaboration diagrams during the sixth week. We illustrated how the bookstore app's components and objects interact and transfer information.  For each functionality, we constructed a diagram, such as the book list diagram, the login communication diagram, the sales statistics diagram, the bookselling diagram, user and author management diagrams. These diagrams aid in understanding the app's communication flow, simplifies difficult scenarios, and helps in the development and documentation processes.
+
+# Week 7
+
+This week I worked on ERD.
