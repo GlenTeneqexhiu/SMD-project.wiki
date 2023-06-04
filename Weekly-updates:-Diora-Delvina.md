@@ -17,3 +17,11 @@ In the 4th week, Ira and I worked on use case diagrams separate for each user ty
 # Week 6
 
 During this week I worked with Ira to complete the communication diagrams. The communication diagrams show the flow of messages between objects and the implied relationships between classes. We made separate diagrams for the main functionalities of our program, which contain: the login communication diagram, the book list diagram, the sales statistics diagram, the bookselling diagram, author management, and user management.  
+
+# Week 7 
+
+During this week I completed the organizational requirements for the documentation process including environmental, operational, and development requirements.
+
+# Week 8
+
+This week i was responsible in finishing level 0 and level 1 of DFD.
