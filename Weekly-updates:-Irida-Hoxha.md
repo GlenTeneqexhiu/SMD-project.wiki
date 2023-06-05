@@ -20,4 +20,4 @@ I worked with Diora to build the project's communication/collaboration diagrams 
 
 # Week 7
 
-This week I worked on ERD.
+This week I worked on RS,ERD and was responsible for level 2 DFD.
